@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JoKemPo - Jogo interativo de Pedra, Papel e Tesoura contra o computador">
+    <meta name="theme-color" content="#0f172a">
+    <title>DevClub/JoKemPo - Jogo Pedra, Papel e Tesoura</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container" role="main" aria-label="Jogo JoKemPo - Pedra, Papel e Tesoura">
+        <h1>🎮 JoKemPo 🎮</h1>
+
+        <div class="choices" role="group" aria-label="Escolha sua jogada">
+            <button id="rock" aria-label="Jogar Pedra">&#x270A;</button>
+            <button id="paper" aria-label="Jogar Papel">&#x1F590;</button>
+            <button id="scissors" aria-label="Jogar Tesoura">&#x270C;</button>
+        </div>
+
+        <div class="game-info" role="region" aria-live="polite" aria-label="Informações do jogo">
+            <p class="pc-choice">PC escolheu: <span id="pc-emoji" aria-label="Escolha do computador">❓</span></p>
+            <p class="result" role="status" aria-live="assertive" aria-label="Resultado da rodada"></p>
+        </div>
+
+        <div class="scores" role="region" aria-label="Placar do jogo">
+            <p class="your-score">Sua pontuação: <span aria-label="Pontos do jogador">0</span></p>
+            <p class="machine-score">Pontuação do computador: <span aria-label="Pontos do computador">0</span></p>
+        </div>
+
+        <button id="reset" class="reset-btn" aria-label="Resetar pontos do jogo">🔄 Resetar Pontos</button>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
